@@ -2,6 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: frontend-deployment
+  namespace: nimc-app
   labels:
     app: frontend
     tier: frontend
@@ -18,7 +19,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: successtech/bcf5:latest
+        image: ndacksonanthony/frontend:day5
         ports:
         - containerPort: 80
         volumeMounts:
